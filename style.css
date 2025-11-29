@@ -1,0 +1,195 @@
+body{
+    background-color: #FEFBF1 ;
+}
+.card{
+width: 100%;
+height: 61px;
+
+top: 7px;
+
+}
+.cards{
+    background-color: #FEFBF1;
+    color: #703412;
+    position: relative;
+ ;
+}
+.card p{
+    position: absolute;
+    font-family: Roboto;
+font-weight: 400px;
+font-style: Regular;
+font-size: 14px;
+line-height: 21px;
+letter-spacing: 0%;
+
+}
+.card2{
+    
+    width: 100%;
+height: 572px;
+
+opacity: 1;
+top: 68px;
+
+}
+.card2 p{
+    position: relative;
+   
+}
+.matn{
+font-family: Roboto;
+font-weight: 400px;
+font-style: Regular;
+font-size: 50px;
+line-height: 44px;
+letter-spacing: 1.6px;
+text-transform: uppercase;
+width: 848px;
+height: 264px;
+opacity: 1;
+top: 253px;
+left: 72px;
+}
+.cards2{
+
+    width:100%;
+height: 1091px;
+opacity: 1;
+top: 633px;
+
+}
+.card3{
+    
+    width: 1056px;
+height: 1941px;
+opacity: 1;
+top: 633px;
+left: 72px;
+
+}
+.card4{
+    color: #703412;
+
+position: absolute;
+    width: 600px;
+height: 123px;
+opacity: 1;
+top: 633px;
+left: 72px;
+font-size: 20px;
+
+}
+img{
+    width: 312px;
+height: 310px;
+opacity: 1;
+top: 2052px;
+left: 816px;
+border-radius: 8px;
+
+}
+.card5{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 200px;
+    row-gap: 50px;
+}
+.footer{
+
+    width: 100%;
+height: 644px;
+opacity: 1;
+
+background-color: #084935;
+
+}
+.card6{
+    position: absolute;
+}
+.CONTACT{
+    position: relative;
+    width: 69px;
+height: 18px;
+opacity: 1;
+top: 200px;
+left: 72px; 
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 18px;
+letter-spacing: 1.6px;
+text-transform: uppercase;
+
+}
+.Were{
+    position: relative;
+    width: 711px;
+height: 39px;
+opacity: 1;
+top: 220px;
+left: 72px;
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 30px;
+line-height: 38.4px;
+letter-spacing: 0%;
+
+}
+.footer p{
+ color: #FFFFFF;
+
+
+}
+.If{
+    position: relative;
+    width: 494px;
+height: 39px;
+opacity: 1;
+top: 221px;
+left: 72px;
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 31px;
+line-height: 38.4px;
+letter-spacing: 0%;
+
+}
+.card7{
+    position: relative;
+ color: #FFFFFF;
+   
+    width: 95px;
+height: 2px;
+top: 223px;
+left: 72px;
+opacity: 1;
+column-gap: 250px;
+display: flex;
+display: grid;
+grid-template-columns: repeat(4,1fr);
+}
+.card6{
+    position: relative;
+  width: 169px;
+height: 24px;
+top: 350px;
+left: 72px;
+opacity: 1;
+  font-family: Roboto;
+font-size: 17px;
+line-height: 24px;
+
+}
+.box{
+    position: relative;
+    width: 1200px;
+height: 1px;
+top: 340px;
+opacity: 1;
+border: 1px solid white;
+}
+
